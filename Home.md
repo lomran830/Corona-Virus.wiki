@@ -3,6 +3,7 @@
 ### This Design Without Framework, i use
 * HTML
 * CSS
+* scss
 * Jequery
 ***
 
