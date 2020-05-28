@@ -5,7 +5,9 @@
 * CSS
 * scss
 * Jequery
+* javascript
+* es6
 ***
 
 **visit us, please....**
-https://naughty-newton-516d50.netlify.com/
+https://xenodochial-almeida-a8dab4.netlify.app/
